@@ -1,0 +1,267 @@
+  /* 青春阳光主题配色 - 面向K12学生 */
+
+:root {
+  /* 主色调 - 活力青绿色 */
+  --el-color-primary: #4ECDC4;
+  --el-color-primary-light-3: #6DD5D0;
+  --el-color-primary-light-5: #8FE0DC;
+  --el-color-primary-light-7: #B3EBE8;
+  --el-color-primary-light-8: #D4F3F1;
+  --el-color-primary-light-9: #EEFCFB;
+  --el-color-primary-dark-2: #3BA99E;
+
+  /* 成功色 - 清新绿 */
+  --el-color-success: #52C41A;
+  --el-color-success-light-3: #7BD459;
+  --el-color-success-light-5: #A3E08C;
+  --el-color-success-light-7: #C7ECB8;
+  --el-color-success-light-8: #E0F5D6;
+  --el-color-success-light-9: #F0FAEA;
+  --el-color-success-dark-2: #389E0D;
+
+  /* 警告色 - 温暖橙 */
+  --el-color-warning: #FF9F43;
+  --el-color-warning-light-3: #FFB976;
+  --el-color-warning-light-5: #FFCFA3;
+  --el-color-warning-light-7: #FFE3CC;
+  --el-color-warning-light-8: #FFEFE0;
+  --el-color-warning-light-9: #FFF7F0;
+  --el-color-warning-dark-2: #E67E22;
+
+  /* 危险色 - 活力红 */
+  --el-color-danger: #FF6B6B;
+  --el-color-danger-light-3: #FF8E8E;
+  --el-color-danger-light-5: #FFB3B3;
+  --el-color-danger-light-7: #FFD1D1;
+  --el-color-danger-light-8: #FFE0E0;
+  --el-color-danger-light-9: #FFF0F0;
+  --el-color-danger-dark-2: #EE5A5A;
+
+  /* 信息色 - 天空蓝 */
+  --el-color-info: #5DADE2;
+  --el-color-info-light-3: #85C1E9;
+  --el-color-info-light-5: #AED6F1;
+  --el-color-info-light-7: #D4E6F1;
+  --el-color-info-light-8: #E8F4F8;
+  --el-color-info-light-9: #F2F9FC;
+  --el-color-info-dark-2: #3498DB;
+
+  /* 背景色 */
+  --el-bg-color: #FFFFFF;
+  --el-bg-color-page: #FFF9F0;
+  --el-bg-color-overlay: #FFFFFF;
+
+  /* 文字色 */
+  --el-text-color-primary: #2C3E50;
+  --el-text-color-regular: #34495E;
+  --el-text-color-secondary: #5D6D7E;
+  --el-text-color-placeholder: #95A5A6;
+  --el-text-color-disabled: #BDC3C7;
+
+  /* 边框色 */
+  --el-border-color: #E8E8E8;
+  --el-border-color-light: #F0F0F0;
+  --el-border-color-lighter: #F5F5F5;
+  --el-border-color-extra-light: #FAFAFA;
+
+  /* 填充色 */
+  --el-fill-color: #F8F9FA;
+  --el-fill-color-light: #F5F6F7;
+  --el-fill-color-lighter: #FAFAFB;
+  --el-fill-color-extra-light: #FAFAFA;
+  --el-fill-color-dark: #EBEEF5;
+  --el-fill-color-darker: #E4E7ED;
+  --el-fill-color-blank: #FFFFFF;
+
+  /* 圆角 */
+  --el-border-radius-base: 12px;
+  --el-border-radius-small: 8px;
+  --el-border-radius-round: 20px;
+
+  /* 阴影 */
+  --el-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --el-box-shadow-light: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --el-box-shadow-lighter: 0 2px 4px rgba(0, 0, 0, 0.02);
+  --el-box-shadow-dark: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* 按钮样式优化 */
+.el-button {
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.el-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
+}
+
+.el-button--primary {
+  background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);
+  border: none;
+}
+
+.el-button--success {
+  background: linear-gradient(135deg, #52C41A 0%, #389E0D 100%);
+  border: none;
+}
+
+.el-button--warning {
+  background: linear-gradient(135deg, #FF9F43 0%, #E67E22 100%);
+  border: none;
+}
+
+.el-button--danger {
+  background: linear-gradient(135deg, #FF6B6B 0%, #EE5A5A 100%);
+  border: none;
+}
+
+/* 卡片样式 */
+.el-card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.el-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.el-card__header {
+  border-bottom: 1px solid #F0F0F0;
+  padding: 18px 20px;
+  font-weight: 600;
+}
+
+/* 输入框样式 */
+.el-input__wrapper {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.el-input__inner {
+  border-radius: 12px;
+}
+
+/* 标签样式 */
+.el-tag {
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+/* 菜单样式 */
+.el-menu {
+  border-right: none;
+}
+
+.el-menu-item {
+  border-radius: 0 20px 20px 0;
+  margin-right: 12px;
+  transition: all 0.3s ease;
+}
+
+.el-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.el-menu-item.is-active {
+  background-color: rgba(255, 230, 109, 0.2) !important;
+  font-weight: 600;
+}
+
+/* 表格样式 */
+.el-table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.el-table th {
+  background-color: #F8F9FA !important;
+  font-weight: 600;
+}
+
+/* 对话框样式 */
+.el-dialog {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.el-dialog__header {
+  background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);
+  padding: 20px;
+  margin-right: 0;
+}
+
+.el-dialog__title {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.el-dialog__headerbtn .el-dialog__close {
+  color: #FFFFFF;
+}
+
+/* 消息提示样式 */
+.el-message {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 进度条样式 */
+.el-progress-bar__outer {
+  border-radius: 10px;
+  background-color: #F0F0F0;
+}
+
+.el-progress-bar__inner {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #4ECDC4 0%, #44A08D 100%);
+}
+
+/* 单选框和复选框 */
+.el-radio__input.is-checked .el-radio__inner {
+  background-color: #4ECDC4;
+  border-color: #4ECDC4;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: #4ECDC4;
+  border-color: #4ECDC4;
+}
+
+/* 滑块样式 */
+.el-slider__bar {
+  background-color: #4ECDC4;
+}
+
+.el-slider__button {
+  border-color: #4ECDC4;
+}
+
+/* 步骤条样式 */
+.el-step__head.is-success {
+  color: #52C41A;
+  border-color: #52C41A;
+}
+
+.el-step__title.is-success {
+  color: #52C41A;
+}
+
+/* 徽章样式 */
+.el-badge__content {
+  background-color: #FF6B6B;
+  border: none;
+}
+
+/* 分页样式 */
+.el-pagination.is-background .el-pager li:not(.is-disabled).is-active {
+  background-color: #4ECDC4;
+}
+
+.el-pagination.is-background .el-pager li:not(.is-disabled):hover {
+  color: #4ECDC4;
+}
